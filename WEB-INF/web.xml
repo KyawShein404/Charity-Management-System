@@ -1,0 +1,328 @@
+<web-app>
+	
+	
+	<servlet>
+<servlet-name>User</servlet-name>
+<servlet-class>Controller.LogOutServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>User</servlet-name>
+<url-pattern>/LogOut1</url-pattern>
+</servlet-mapping>
+	
+
+<servlet>
+<servlet-name>UserController</servlet-name>
+<servlet-class>Controller.UserController</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>UserController</servlet-name>
+<url-pattern>/usercreat3</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>UserloginServlet</servlet-name>
+<servlet-class>Controller.UserloginServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>UserloginServlet</servlet-name>
+<url-pattern>/userLogin10</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>AdminLoginServlet</servlet-name>
+<servlet-class>Controller.AdminLoginServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>AdminLoginServlet</servlet-name>
+<url-pattern>/adLogin1</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>ApproachServlet</servlet-name>
+<servlet-class>Controller.ApproachServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>ApproachServlet</servlet-name>
+<url-pattern>/ApproachServlet</url-pattern>
+</servlet-mapping>
+
+
+<welcome-file-list>
+<welcome-file>userlist.jsp</welcome-file>
+</welcome-file-list>
+<servlet>
+<servlet-name>DisplayuserServlet</servlet-name>
+<servlet-class>Controller.DisplayuserServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>DisplayuserServlet</servlet-name>
+<url-pattern>/acclist1</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+<servlet-name>UserFeedbackController</servlet-name>
+<servlet-class>Controller.UserFeedbackController</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>UserFeedbackController</servlet-name>
+<url-pattern>/feedback1</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>UserFeedback</servlet-name>
+<servlet-class>Controller.DisplayUserFeedback</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>UserFeedback</servlet-name>
+<url-pattern>/feedbacklist2</url-pattern>
+</servlet-mapping>
+
+
+ <servlet>
+<servlet-name>RequestController</servlet-name>
+<servlet-class>Controller.RequestController</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>RequestController</servlet-name>
+<url-pattern>/userrequest1</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>DisplayRequestServlet</servlet-name>
+    <servlet-class>Controller.DisplayRequestServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>DisplayRequestServlet</servlet-name>
+    <url-pattern>/requestList</url-pattern>
+</servlet-mapping> 
+
+<servlet>
+<servlet-name>Volunteers</servlet-name>
+<servlet-class>Controller.VolunteerController</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>Volunteers</servlet-name>
+<url-pattern>/Volunteer1</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>Volunteers2</servlet-name>
+<servlet-class>Controller.DisplayVolunteer</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>Volunteers2</servlet-name>
+<url-pattern>/volunteer2</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>Delete</servlet-name>
+<servlet-class>Controller.VolunteerDelete</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>Delete</servlet-name>
+<url-pattern>/volunteer3</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>List</servlet-name>
+<servlet-class>Controller.UserDisplayVolunter</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>List</servlet-name>
+<url-pattern>/volunteer4</url-pattern>
+</servlet-mapping>
+
+
+
+<servlet>
+<servlet-name>MoneyController</servlet-name>
+<servlet-class>Controller.MoneyController</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>MoneyController</servlet-name>
+<url-pattern>/Donor1</url-pattern>
+</servlet-mapping>
+
+<servlet>
+<servlet-name>MoneyControllerrequest</servlet-name>
+<servlet-class>Controller.MoneyControllerRequest</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>MoneyControllerrequest</servlet-name>
+<url-pattern>/Donor1request</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+    <servlet-name>DisplayMoney</servlet-name>
+    <servlet-class>Controller.DisplayMoney</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>DisplayMoney</servlet-name>
+    <url-pattern>/moneyList</url-pattern>
+</servlet-mapping> 
+
+
+<servlet>
+    <servlet-name>DisplayMoneymin</servlet-name>
+    <servlet-class>Controller.DisplayMoneymin</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>DisplayMoneymin</servlet-name>
+    <url-pattern>/moneyListmin</url-pattern>
+</servlet-mapping> 
+ 
+ 
+ 
+ <servlet>
+<servlet-name>FoodController</servlet-name>
+<servlet-class>Controller.FoodController</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>FoodController</servlet-name>
+<url-pattern>/Food1</url-pattern>
+</servlet-mapping>
+ 
+ 
+ <servlet>
+    <servlet-name>DisplayFood</servlet-name>
+    <servlet-class>Controller.DisplayFood</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>DisplayFood</servlet-name>
+    <url-pattern>/foodList</url-pattern>
+</servlet-mapping> 
+
+<!--<servlet>
+    <servlet-name>DeleteServlet</servlet-name>
+    <servlet-class>Controller.FoodDeleteServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>DeleteServlet</servlet-name>
+    <url-pattern>/FoodDeleteServlet</url-pattern>
+</servlet-mapping>-->
+
+
+<servlet>
+    <servlet-name>MoneyDelete</servlet-name>
+    <servlet-class>Controller.MoneyDeleteServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>MoneyDelete</servlet-name>
+    <url-pattern>/MoneyDeleteServlet</url-pattern>
+</servlet-mapping>
+
+
+<!--<servlet>
+    <servlet-name>FoodUpdate1</servlet-name>
+    <servlet-class>Controller.FoodUpdate</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>FoodUpdate1</servlet-name>
+    <url-pattern>/UpdateFoodServlet</url-pattern>
+</servlet-mapping>-->
+
+
+<servlet>
+    <servlet-name>MoneyUpdate1</servlet-name>
+    <servlet-class>Controller.MoneyUpdate</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>MoneyUpdate1</servlet-name>
+    <url-pattern>/UpdateMoneyServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>MoneyUpdateServlet</servlet-name>
+    <servlet-class>Controller.MoneyUpdateServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>MoneyUpdateServlet</servlet-name>
+    <url-pattern>/MoneyUpdateServlet</url-pattern>
+</servlet-mapping>
+
+
+<!--<servlet>
+    <servlet-name>RequestDelete1</servlet-name>
+    <servlet-class>Controller.RequestDelete</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>RequestDelete1</servlet-name>
+    <url-pattern>/RequestDeleteServlet</url-pattern>
+</servlet-mapping>-->
+
+
+<servlet>
+    <servlet-name>RequestUpdate1</servlet-name>
+    <servlet-class>Controller.RequestUpdate</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>RequestUpdate1</servlet-name>
+    <url-pattern>/RequestUpdate</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>TotalMoneyAmountServlet</servlet-name>
+    <servlet-class>Controller.TotalMoneyListServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>TotalMoneyAmountServlet</servlet-name>
+    <url-pattern>/totalmoney</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>TotalMoneyAmountServletRequest</servlet-name>
+    <servlet-class>Controller.RequestTotalMoneyListServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>TotalMoneyAmountServletRequest</servlet-name>
+    <url-pattern>/requesttotalMoney</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+    <servlet-name>AdminApprove</servlet-name>
+    <servlet-class>Controller.AdminApproveServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AdminApprove</servlet-name>
+    <url-pattern>/AdminApproveServlet</url-pattern>
+</servlet-mapping>
+
+
+ <servlet>
+    <servlet-name>MoneyListServlet3</servlet-name>
+    <servlet-class>Controller.MoneyDonorListServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>MoneyListServlet3</servlet-name>
+    <url-pattern>/moneyList4</url-pattern>
+</servlet-mapping> 
+
+
+<servlet>
+    <servlet-name>FoodListServlet1</servlet-name>
+    <servlet-class>Controller.FoodDonorListServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>FoodListServlet1</servlet-name>
+    <url-pattern>/FoodList1</url-pattern>
+</servlet-mapping> 
+
+<servlet>
+    <servlet-name>RequestServlet1</servlet-name>
+    <servlet-class>Controller.RequestListServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>RequestServlet1</servlet-name>
+    <url-pattern>/requestList1</url-pattern>
+</servlet-mapping>
+
+ </web-app> 
+ 
+ 
+
+
